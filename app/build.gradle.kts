@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.borisonekenobi.healthdigest"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.borisonekenobi.healthdigest"
