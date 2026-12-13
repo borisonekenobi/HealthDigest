@@ -22,54 +22,59 @@ import com.borisonekenobi.healthdigest.R
 fun SettingsScreen(navController: NavController, modifier: Modifier = Modifier) {
     Column(modifier = modifier) {
         ListItem(
-            headlineContent = { Text(stringResource(R.string.personal_information)) },
             modifier = Modifier.clickable { navController.navigate("personal-information") },
             leadingContent = {
                 Icon(
                     imageVector = Icons.Filled.Person,
                     contentDescription = stringResource(R.string.personal_information)
                 )
-            })
+            },
+            content = { Text(stringResource(R.string.personal_information)) },
+        )
 
         ListItem(
-            headlineContent = { Text(stringResource(R.string.goal_preferences)) },
             modifier = Modifier.clickable { navController.navigate("goal-preferences") },
             leadingContent = {
                 Icon(
                     imageVector = Icons.Filled.Flag,
                     contentDescription = stringResource(R.string.goal_preferences)
                 )
-            })
+            },
+            content = { Text(stringResource(R.string.goal_preferences)) },
+        )
 
         ListItem(
-            headlineContent = { Text(stringResource(R.string.report_preferences)) },
             modifier = Modifier.clickable { navController.navigate("report-preferences") },
             leadingContent = {
                 Icon(
                     imageVector = Icons.Filled.Analytics,
                     contentDescription = stringResource(R.string.report_preferences)
                 )
-            })
+            },
+            content = { Text(stringResource(R.string.report_preferences)) },
+        )
 
         ListItem(
-            headlineContent = { Text(stringResource(R.string.system_preferences)) },
             modifier = Modifier.clickable { navController.navigate("system-preferences") },
             leadingContent = {
                 Icon(
                     imageVector = Icons.Filled.Settings,
                     contentDescription = stringResource(R.string.system_preferences)
                 )
-            })
+            },
+            content = { Text(stringResource(R.string.system_preferences)) },
+        )
 
         ListItem(
-            headlineContent = { Text(stringResource(R.string.health_connect)) },
             modifier = Modifier.clickable { navController.navigate("health-connect") },
             leadingContent = {
                 Icon(
                     imageVector = Icons.Filled.Sync,
                     contentDescription = stringResource(R.string.health_connect)
                 )
-            })
+            },
+            content = { Text(stringResource(R.string.health_connect)) },
+        )
     }
 }
 
